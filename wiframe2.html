@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JelajahIPS - Wireframe 2 Daftar Materi</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="materi">
+<div class="wrap">
+<nav>
+  <a class="logo" href="wiframe1.html" style="margin-right:auto;font-size:22px">🌍 JelajahIPS</a>
+  <a href="wiframe1.html">Beranda</a>
+  <a href="wiframe2.html" class="on">Materi</a>
+  <a href="wiframe4.html">Kuis</a>
+  <a href="#" onclick="openPeta();return false">Peta</a>
+  <a href="#" onclick="openVideo();return false">Video</a>
+  <a href="#" onclick="openForum();return false">Forum</a>
+  <button class="btn or" id="btnMasuk" onclick="openLogin()">Masuk</button>
+</nav>
+<main>
+<div class="card"><div class="crumb"><a href="wiframe1.html">Beranda</a> &gt; Materi</div><h2 id="judul">Daftar Materi IPS</h2></div>
+<div class="card bar">
+  <input id="fq" placeholder="Cari materi...">
+  <select id="fm"><option value="">Mapel (Semua)</option><option>Geografi</option><option>Sejarah</option><option>Ekonomi</option><option>Sosiologi</option></select>
+  <select id="fk"><option value="">Kelas (Semua)</option><option>VII</option><option>VIII</option><option>IX</option></select>
+</div>
+<div id="list"></div>
+</main>
+<footer>© 2026 JelajahIPS | <a href="#" onclick="info('Tentang','JelajahIPS adalah platform belajar IPS interaktif untuk siswa SMP.');return false">Tentang</a> | <a href="#" onclick="info('Kontak','Email: halo@jelajahips.id');return false">Kontak</a> | <a href="#" onclick="info('Kebijakan Privasi','Data belajar Anda hanya disimpan di perangkat ini.');return false">Kebijakan Privasi</a></footer>
+</div>
+<div class="modal" id="modal"><div class="box" id="modalBox"></div></div>
+<script src="script.js"></script>
+</body>
+</html>

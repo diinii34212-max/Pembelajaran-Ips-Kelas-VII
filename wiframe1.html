@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JelajahIPS - Wireframe 1 Beranda</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+<div class="wrap">
+<nav>
+  <a class="logo" href="wiframe1.html" style="margin-right:auto;font-size:22px">🌍 JelajahIPS</a>
+  <a href="wiframe1.html" class="on">Beranda</a>
+  <a href="wiframe2.html">Materi</a>
+  <a href="wiframe4.html">Kuis</a>
+  <a href="#" onclick="openPeta();return false">Peta</a>
+  <a href="#" onclick="openVideo();return false">Video</a>
+  <a href="#" onclick="openForum();return false">Forum</a>
+  <button class="btn or" id="btnMasuk" onclick="openLogin()">Masuk</button>
+</nav>
+<main>
+<div class="hero">
+  <div class="l"><small id="sapa">Selamat belajar!</small><h1>Belajar IPS Jadi Seru!</h1>
+    <p>Materi, video, peta, dan kuis interaktif untuk siswa SMP</p><br>
+    <a class="btn or" href="wiframe2.html">Mulai Belajar</a></div>
+  <div class="r"><img id="heroImg" src="Gambar Benner.jpeg" alt="Siswa SMP dengan latar Candi Borobudur dan peta Indonesia"></div>
+</div>
+<h2 class="sec">Pilih Mata Pelajaran</h2>
+<div class="grid">
+    <a class="mapel" style="background:#d6efe9" href="wiframe2.html?mapel=Geografi"><div class="ic">🌍</div>Geografi
+      <div style="font-size:13px;font-weight:400;margin-top:6px">Mempelajari bumi, peta, iklim, dan lingkungan.</div></a>
+    <a class="mapel" style="background:#fbe4ea" href="wiframe2.html?mapel=Sejarah"><div class="ic">🏛️</div>Sejarah
+      <div style="font-size:13px;font-weight:400;margin-top:6px">Mempelajari peristiwa masa lalu dan peradaban.</div></a>
+    <a class="mapel" style="background:#dff0f3" href="wiframe2.html?mapel=Ekonomi"><div class="ic">💰</div>Ekonomi
+      <div style="font-size:13px;font-weight:400;margin-top:6px">Mempelajari produksi, distribusi, dan konsumsi.</div></a>
+    <a class="mapel" style="background:#ebe1f2" href="wiframe2.html?mapel=Sosiologi"><div class="ic">👥</div>Sosiologi
+      <div style="font-size:13px;font-weight:400;margin-top:6px">Mempelajari interaksi dan kehidupan masyarakat.</div></a>
+</div>
+<h2 class="sec">Materi Terbaru</h2>
+<div class="grid" id="terbaru"></div>
+</main>
+<footer>© 2026 JelajahIPS | <a href="#" onclick="info('Tentang','JelajahIPS adalah platform belajar IPS interaktif untuk siswa SMP.');return false">Tentang</a> | <a href="#" onclick="info('Kontak','Email: halo@jelajahips.id');return false">Kontak</a> | <a href="#" onclick="info('Kebijakan Privasi','Data belajar Anda hanya disimpan di perangkat ini.');return false">Kebijakan Privasi</a></footer>
+</div>
+<div class="modal" id="modal"><div class="box" id="modalBox"></div></div>
+<script src="script.js"></script>
+</body>
+</html>
